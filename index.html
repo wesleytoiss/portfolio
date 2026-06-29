@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Profissional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">MeuPortfólio</div>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <p>Olá! Meu nome é Wesley, sou desenvolvedor de software focado em criar soluções web eficientes e elegantes.</p>
+            <p><strong>Hobbies:</strong> Nos meus tempos livres, gosto de ler sobre tecnologia, praticar esportes e jogar videogames.</p>
+        </div>
+    </section>
+
+    <section id="formacao" class="section bg-light">
+        <div class="container">
+            <h2>Formação</h2>
+            <div class="card">
+                <h3>Formação Acadêmica</h3>
+                <p>Análise e Desenvolvimento de Sistemas - Centro Universitário Uninter (2026 - 2028)</p>
+            </div>
+            <div class="card">
+                <h3>Idiomas</h3>
+                <p>Português (Nativo) | Inglês (Avançado)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2>Portfólio</h2>
+            <div class="portfolio-grid">
+                <div class="project-card">
+                    <h3>Projeto 01 - E-commerce</h3>
+                    <p>Uma loja virtual simples construída em HTML e CSS.</p>
+                    <a href="https://github.com/" target="_blank" class="btn">Ver Repositório</a>
+                </div>
+                <div class="project-card">
+                    <h3>Projeto 02 - Dashboard</h3>
+                    <p>Painel de controle de dados corporativos com JavaScript puro.</p>
+                    <a href="https://github.com/" target="_blank" class="btn">Ver Repositório</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section bg-light">
+        <div class="container">
+            <h2>Contato</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+            <div id="formFeedback" class="feedback-message"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
